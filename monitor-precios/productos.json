@@ -1,0 +1,34 @@
+[
+  {
+    "id": "solotodo-ram",
+    "categoria": "ram",
+    "tipo": "listado",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/search?search=ram",
+    "activo": true
+  },
+  {
+    "id": "solotodo-monitor",
+    "categoria": "monitor",
+    "tipo": "listado",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/search?search=monitores",
+    "activo": true
+  },
+  {
+    "id": "solotodo-teclado",
+    "categoria": "teclado",
+    "tipo": "listado",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/search?search=teclados",
+    "activo": true
+  },
+  {
+    "id": "solotodo-mouse",
+    "categoria": "mouse",
+    "tipo": "listado",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/search?search=mouse",
+    "activo": true
+  }
+]
