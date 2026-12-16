@@ -1,29 +1,29 @@
 # Documentos legales de Radar de Ofertas
 
-Sitio estático en español para publicar las condiciones de uso y la política de privacidad de un bot de Discord que avisa de restock y cambios de precio en periféricos.
+Sitio estático en español para publicar las condiciones de uso y la política de privacidad de **Radar de Ofertas**, un bot de Discord que envía alertas de restock y cambios de precio en periféricos.
 
-## Archivos
+## Archivos incluidos
 
-- `index.html`: portada legal.
-- `terms.html`: condiciones de uso.
-- `privacy.html`: política de privacidad.
-- `styles.css`: estilos compartidos y diseño adaptable.
-- `.github/workflows/pages.yml`: publicación automática en GitHub Pages al actualizar la rama `main`.
+- `index.html`: portada legal del proyecto.
+- `terms.html`: condiciones de uso del servicio.
+- `privacy.html`: política de privacidad y tratamiento de datos.
+- `styles.css`: hoja de estilos compartida con diseño adaptable.
+- `.github/workflows/pages.yml`: flujo de trabajo de GitHub Actions para despliegue automático en GitHub Pages desde la rama `main`.
 
-## Antes de publicar
+## Estructura y funcionamiento del bot
 
-1. Sustituye el nombre provisional “Radar de Ofertas” por el nombre real del bot, si es distinto.
-2. En `privacy.html`, completa la identidad del operador, un medio de contacto y el plazo real de conservación de registros y copias de seguridad.
-3. Verifica los datos que almacena realmente el bot, cómo se borran, dónde se alojan y qué proveedores acceden a ellos. Ajusta la política para que coincida con esa implementación.
-4. Confirma si existen enlaces de afiliado o acuerdos comerciales y revela claramente cualquier relación aplicable.
-5. Revisa ambos textos conforme a la jurisdicción donde operas y a los países de tus usuarios. Estos documentos son una base informativa, no asesoramiento legal.
+El bot opera mediante consultas periódicas a páginas públicas de productos para detectar disponibilidad y variaciones de precio. Solo almacena localmente en formato JSON las URLs monitoreadas, el último precio registrado y el estado de stock de cada artículo, sin recopilar mensajes privados ni datos personales de los usuarios de Discord más allá de la configuración del canal o webhook donde se envían las notificaciones.
 
-## Publicar con GitHub Pages
+## Lista de verificación antes de publicar
 
-1. Crea un repositorio en GitHub y sube el contenido de esta carpeta, incluida la carpeta `.github/workflows`.
-2. Usa la rama `main`. El flujo de trabajo de GitHub Actions publicará el sitio automáticamente después de cada actualización.
-3. En el repositorio, abre **Settings → Pages** y selecciona **GitHub Actions** como origen si todavía no está seleccionado.
-4. Cuando termine la primera publicación, GitHub mostrará la URL del sitio en esa misma sección. Tendrá esta forma: `https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`.
-5. Los documentos estarán en `/terms.html` y `/privacy.html` dentro de esa dirección.
+1. Confirmar que el nombre **Radar de Ofertas** coincida con el nombre registrado en el Portal de Desarrolladores de Discord.
+2. Verificar que en `privacy.html` figuren los datos de contacto del responsable del proyecto (**Francisco Ibaceta**) y el plazo de conservación de registros técnicos.
+3. Revisar que `terms.html` y `privacy.html` reflejen con exactitud las tiendas monitoreadas, el alojamiento utilizado y la ausencia de enlaces de afiliado o acuerdos comerciales (o declarar su existencia si se incorporan en el futuro).
+4. Validar ambos documentos de acuerdo con la legislación aplicable en Chile y las políticas vigentes para desarrolladores de Discord.
 
-Sin un repositorio remoto en GitHub, la página solo existe como archivo local `file:///` y no se puede abrir públicamente desde Discord u otros dispositivos.
+## Despliegue en GitHub Pages
+
+1. Inicializar el repositorio local y vincularlo a GitHub bajo la cuenta `franciscoibaceta8-cmyk` en la rama `main`.
+2. Subir todos los archivos de esta carpeta, incluyendo `.github/workflows/pages.yml`.
+3. En el repositorio en GitHub, ir a **Settings > Pages** y seleccionar **GitHub Actions** como fuente de compilación y despliegue.
+4. Una vez finalizado el flujo de trabajo, el sitio quedará disponible en `https://franciscoibaceta8-cmyk.github.io/NOMBRE-DEL-REPOSITORIO/`, con los enlaces directos `/terms.html` y `/privacy.html` listos para registrar en la configuración de la aplicación en Discord.
