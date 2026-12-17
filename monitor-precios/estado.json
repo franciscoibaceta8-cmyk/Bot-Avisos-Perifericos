@@ -1,0 +1,1406 @@
+{
+  "_meta": {
+    "initialLoadCompleted": true,
+    "initialLoadAt": "2026-12-16T04:20:23.497Z"
+  },
+  "solotodo-129336": {
+    "categoria": "ram",
+    "nombre": "Lenovo V14 IIL (82C400E8CL / 8 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/129336-lenovo-v14-iil-82c400e8cl-8-gb-ram",
+    "price": 389990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.552Z"
+  },
+  "solotodo-356010": {
+    "categoria": "ram",
+    "nombre": "Lenovo ThinkPad T495s (20QKA008CL / 8 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/356010-lenovo-thinkpad-t495s-20qka008cl-8-gb-ram",
+    "price": 319900,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.552Z"
+  },
+  "solotodo-403029": {
+    "categoria": "ram",
+    "nombre": "Dell Latitude 5511 (9YNX493 / 32 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/403029-dell-latitude-5511-9ynx493-32-gb-ram",
+    "price": 549990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.552Z"
+  },
+  "solotodo-422797": {
+    "categoria": "ram",
+    "nombre": "HP 14-DQ2026LA (3V8J8LA / 8 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/422797-hp-14-dq2026la-3v8j8la-8-gb-ram",
+    "price": 289900,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.552Z"
+  },
+  "solotodo-272883": {
+    "categoria": "ram",
+    "nombre": "HP 15-DY1006LA (6QW61LA / 16 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/272883-hp-15-dy1006la-6qw61la-16-gb-ram",
+    "price": 529900,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-360463": {
+    "categoria": "ram",
+    "nombre": "Dell Pro 14 PC14250 (Y5C5C / 32 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/360463-dell-pro-14-pc14250-y5c5c-32-gb-ram",
+    "price": 1700150,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-400786": {
+    "categoria": "ram",
+    "nombre": "Dell Pro 14 PC14250 (6DWCJ / 16 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/400786-dell-pro-14-pc14250-6dwcj-16-gb-ram",
+    "price": 965990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-360467": {
+    "categoria": "ram",
+    "nombre": "Dell Pro 14 PC14250 (Y5C5C / 64 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/360467-dell-pro-14-pc14250-y5c5c-64-gb-ram",
+    "price": 2646830,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-420495": {
+    "categoria": "ram",
+    "nombre": "ASUS ExpertBook B3 (90NX08L1-M00NF0 / 64 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/420495-asus-expertbook-b3-90nx08l1-m00nf0-64-gb-ram",
+    "price": 2414990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-420496": {
+    "categoria": "ram",
+    "nombre": "ASUS ExpertBook B3 (90NX08L1-M00NF0 / 32 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/420496-asus-expertbook-b3-90nx08l1-m00nf0-32-gb-ram",
+    "price": 1477970,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-400903": {
+    "categoria": "ram",
+    "nombre": "Dell Pro 14 PC14250 (6DWCJ / 32 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/400903-dell-pro-14-pc14250-6dwcj-32-gb-ram",
+    "price": 1207490,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-430516": {
+    "categoria": "ram",
+    "nombre": "Lenovo V530 (10UW000JCB / 16 GB RAM / SSD 512 GB)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/430516-lenovo-v530-10uw000jcb-16-gb-ram-ssd-512-gb",
+    "price": 399990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-382485": {
+    "categoria": "ram",
+    "nombre": "Lenovo ThinkPad L14 Gen 2 (20X6S2R500 / 8 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/382485-lenovo-thinkpad-l14-gen-2-20x6s2r500-8-gb-ram",
+    "price": 549990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-355284": {
+    "categoria": "ram",
+    "nombre": "Lenovo Ideacentre AIO 3 24ARE05 (F0EW00GTCL / 8 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/355284-lenovo-ideacentre-aio-3-24are05-f0ew00gtcl-8-gb-ram",
+    "price": 699990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-368410": {
+    "categoria": "ram",
+    "nombre": "Lenovo ThinkPad T14 Gen 2 (20W1S29900 / 16 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/368410-lenovo-thinkpad-t14-gen-2-20w1s29900-16-gb-ram",
+    "price": 499990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-260042": {
+    "categoria": "ram",
+    "nombre": "Dell Latitude 3540 (CN1D2 / 8 GB RAM / 512 GB SSD)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/260042-dell-latitude-3540-cn1d2-8-gb-ram-512-gb-ssd",
+    "price": 729990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-260043": {
+    "categoria": "ram",
+    "nombre": "Dell Latitude 3440 (80C0C / 8 GB RAM / 512 GB SSD)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/260043-dell-latitude-3440-80c0c-8-gb-ram-512-gb-ssd",
+    "price": 849990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-385379": {
+    "categoria": "ram",
+    "nombre": "Lenovo ThinkPad T14 Gen 6 (Intel) (21QD001GCL / 32 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/385379-lenovo-thinkpad-t14-gen-6-intel-21qd001gcl-32-gb-ram",
+    "price": 1931990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-423244": {
+    "categoria": "ram",
+    "nombre": "HP 348 G5 (7EY19LT / 8 GB RAM / SSD 256 GB)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/423244-hp-348-g5-7ey19lt-8-gb-ram-ssd-256-gb",
+    "price": 339990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.553Z"
+  },
+  "solotodo-368683": {
+    "categoria": "ram",
+    "nombre": "Lenovo ThinkPad E14 Gen 4 (Intel) (21E4S1XQ00 / 8 GB RAM)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/368683-lenovo-thinkpad-e14-gen-4-intel-21e4s1xq00-8-gb-ram",
+    "price": 599990,
+    "inStock": true,
+    "sourceId": "solotodo-ram",
+    "checkedAt": "2026-12-16T23:57:02.554Z"
+  },
+  "solotodo-391322": {
+    "categoria": "monitor",
+    "nombre": "Audio-Technica Professional In-Ear Monitor Headphones (ATH-E70)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/391322-audio-technica-professional-in-ear-monitor-headphones-ath-e70",
+    "price": 269990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-400688": {
+    "categoria": "monitor",
+    "nombre": "Dahua DHI-LM65-F400N-V1",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/400688-dahua-dhi-lm65-f400n-v1",
+    "price": 876240,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-270996": {
+    "categoria": "monitor",
+    "nombre": "Dahua LM43-F200",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/270996-dahua-lm43-f200",
+    "price": 397990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-359118": {
+    "categoria": "monitor",
+    "nombre": "Hikvision DS-D5027F3-2P2",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/359118-hikvision-ds-d5027f3-2p2",
+    "price": 144890,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-381656": {
+    "categoria": "monitor",
+    "nombre": "Dahua DHI-LM55-F400N [DHI-LM55-F400N-V1]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/381656-dahua-dhi-lm55-f400n-dhi-lm55-f400n-v1",
+    "price": 571990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-255621": {
+    "categoria": "monitor",
+    "nombre": "Hikvision DS-D5032F3-1V0S",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/255621-hikvision-ds-d5032f3-1v0s",
+    "price": 196774,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-225149": {
+    "categoria": "monitor",
+    "nombre": "Dahua DHI-LM32-F200",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/225149-dahua-dhi-lm32-f200",
+    "price": 263990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-50801": {
+    "categoria": "monitor",
+    "nombre": "Audio-Technica Professional In-Ear Monitor Headphones (ATH-E40)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/50801-audio-technica-professional-in-ear-monitor-headphones-ath-e40",
+    "price": 87990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-400678": {
+    "categoria": "monitor",
+    "nombre": "Dahua LM22-A210Y [DHI-LM22-A210Y-B3-V1]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/400678-dahua-lm22-a210y-dhi-lm22-a210y-b3-v1",
+    "price": 70990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-280319": {
+    "categoria": "monitor",
+    "nombre": "Hikvision DS-D5022F2-1V2",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/280319-hikvision-ds-d5022f2-1v2",
+    "price": 77070,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.040Z"
+  },
+  "solotodo-392552": {
+    "categoria": "monitor",
+    "nombre": "Dahua DHI-LM24-A200Y [DHI-LM24-A200Y-B3-V1]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/392552-dahua-dhi-lm24-a200y-dhi-lm24-a200y-b3-v1",
+    "price": 85990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-408043": {
+    "categoria": "monitor",
+    "nombre": "LG Digital Signage 55VL5PJ-A",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/408043-lg-digital-signage-55vl5pj-a",
+    "price": 1497504,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-396122": {
+    "categoria": "monitor",
+    "nombre": "Dahua DHI-LM50-F400N [DHI-LM50-F400N-V1]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/396122-dahua-dhi-lm50-f400n-dhi-lm50-f400n-v1",
+    "price": 566990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-406114": {
+    "categoria": "monitor",
+    "nombre": "Dahua DHI-LM43-F200N [DHI-LM43-F200N-B4-V1]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/406114-dahua-dhi-lm43-f200n-dhi-lm43-f200n-b4-v1",
+    "price": 308240,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-388127": {
+    "categoria": "monitor",
+    "nombre": "MSI MAG 272QP QD-OLED X24 [9S6-3CF89A-004]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/388127-msi-mag-272qp-qd-oled-x24-9s6-3cf89a-004",
+    "price": 419990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-397615": {
+    "categoria": "monitor",
+    "nombre": "Samsung Odyssey OLED G9 [LS49DG950SLXZS]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/397615-samsung-odyssey-oled-g9-ls49dg950slxzs",
+    "price": 1136990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-415948": {
+    "categoria": "monitor",
+    "nombre": "ASUS ROG Strix ROG Strix OLED XG32UQWMS",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/415948-asus-rog-strix-rog-strix-oled-xg32uqwms",
+    "price": 999990,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.041Z"
+  },
+  "solotodo-278072": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual GeForce RTX 5070 12GB GDDR7 OC Edition [DUAL-RTX5070-O12G / 90YV0M17-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/278072-asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition-dual-rtx5070-o12g-90yv0m17-m0aa00",
+    "price": 1049990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-234035": {
+    "categoria": "monitor",
+    "nombre": "Cooler Master GM34-CWQ ARGB [CMI-GM34-CWQA]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/234035-cooler-master-gm34-cwq-argb-cmi-gm34-cwqa",
+    "price": 465503,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.042Z"
+  },
+  "solotodo-273919": {
+    "categoria": "monitor",
+    "nombre": "Zotac GeForce RTX 5060 Ti 16GB Twin Edge OC [ZT-B50620H-10M]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/273919-zotac-geforce-rtx-5060-ti-16gb-twin-edge-oc-zt-b50620h-10m",
+    "price": 989900,
+    "inStock": true,
+    "sourceId": "solotodo-monitor",
+    "checkedAt": "2026-12-16T23:57:14.042Z"
+  },
+  "solotodo-271311": {
+    "categoria": "teclado",
+    "nombre": "Lenovo Smartcard II (4Y41B69360)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/271311-lenovo-smartcard-ii-4y41b69360",
+    "price": 26990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-381480": {
+    "categoria": "teclado",
+    "nombre": "Fantech Atom87S MK877S - Blue MORI Edition / Taro Switches",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/381480-fantech-atom87s-mk877s-blue-mori-edition-taro-switches",
+    "price": 24590,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-388548": {
+    "categoria": "teclado",
+    "nombre": "Magegee MK-Star Black - Red Switches",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/388548-magegee-mk-star-black-red-switches",
+    "price": 22990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-216630": {
+    "categoria": "teclado",
+    "nombre": "ThundeRobot KG3089 - Blue Switch",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/216630-thunderobot-kg3089-blue-switch",
+    "price": 37990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-84153": {
+    "categoria": "teclado",
+    "nombre": "Thermaltake Neptune Elite RGB Blue (KB-NER-TBBRSP-01)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/84153-thermaltake-neptune-elite-rgb-blue-kb-ner-tbbrsp-01",
+    "price": 46400,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-118568": {
+    "categoria": "teclado",
+    "nombre": "Fiddler Z Gaming Keyboard (FD-KD609)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/118568-fiddler-z-gaming-keyboard-fd-kd609",
+    "price": 8900,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-256191": {
+    "categoria": "teclado",
+    "nombre": "Satechi Slim X1 Bluetooth Backlit Keyboard (ST-BTSX1M)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/256191-satechi-slim-x1-bluetooth-backlit-keyboard-st-btsx1m",
+    "price": 69990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-56136": {
+    "categoria": "teclado",
+    "nombre": "Xtech Revenger Tricolor Keyboard (XTK-520S)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/56136-xtech-revenger-tricolor-keyboard-xtk-520s",
+    "price": 12900,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-81824": {
+    "categoria": "teclado",
+    "nombre": "Genius Slimstar 126 (31310017401)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/81824-genius-slimstar-126-31310017401",
+    "price": 9500,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-133025": {
+    "categoria": "teclado",
+    "nombre": "Logitech POP Keys - Heartbreaker (920-010715)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/133025-logitech-pop-keys-heartbreaker-920-010715",
+    "price": 69990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-412225": {
+    "categoria": "teclado",
+    "nombre": "Onikuma MT902 - Grey",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/412225-onikuma-mt902-grey",
+    "price": 37490,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-393597": {
+    "categoria": "teclado",
+    "nombre": "Cougar Ultimus Pro - White (37ULPM1MW.0002)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/393597-cougar-ultimus-pro-white-37ulpm1mw0002",
+    "price": 57990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-73946": {
+    "categoria": "teclado",
+    "nombre": "Lenovo Preferred Pro (7ZB7A05522)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/73946-lenovo-preferred-pro-7zb7a05522",
+    "price": 12990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.865Z"
+  },
+  "solotodo-417573": {
+    "categoria": "teclado",
+    "nombre": "Redragon Sindri K671 (Red Switch) (Español) (K671 SP)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/417573-redragon-sindri-k671-red-switch-espanol-k671-sp",
+    "price": 24990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-392639": {
+    "categoria": "teclado",
+    "nombre": "AULA L99 - Blue Rain / Rainy Switch",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/392639-aula-l99-blue-rain-rainy-switch",
+    "price": 135703,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-391273": {
+    "categoria": "teclado",
+    "nombre": "Onikuma MT706 - Black",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/391273-onikuma-mt706-black",
+    "price": 53991,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-135125": {
+    "categoria": "teclado",
+    "nombre": "Logitech G413 SE (920-010433)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/135125-logitech-g413-se-920-010433",
+    "price": 60990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-429707": {
+    "categoria": "teclado",
+    "nombre": "GravaStar Mercury K1 Pro - Interstellar Silver (GSK1PRO_S_CGRY)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/429707-gravastar-mercury-k1-pro-interstellar-silver-gsk1pro_s_cgry",
+    "price": 290903,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-45785": {
+    "categoria": "teclado",
+    "nombre": "Genius Scorpion K220 (31310475101)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/45785-genius-scorpion-k220-31310475101",
+    "price": 7490,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-263773": {
+    "categoria": "teclado",
+    "nombre": "Logitech G515 TKL Tactile English - Black (920-012868)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/263773-logitech-g515-tkl-tactile-english-black-920-012868",
+    "price": 82990,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T04:46:00.911Z"
+  },
+  "solotodo-94902": {
+    "categoria": "mouse",
+    "nombre": "Onikuma Gaming House CW905 - Black",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/94902-onikuma-gaming-house-cw905-black",
+    "price": 12990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.247Z"
+  },
+  "solotodo-167979": {
+    "categoria": "mouse",
+    "nombre": "Disney Minnie Cat + MousePad (76410-NOC-ESP-12)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/167979-disney-minnie-cat-mousepad-76410-noc-esp-12",
+    "price": 3990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-29270": {
+    "categoria": "mouse",
+    "nombre": "Logitech M185 - Grey (910-002225)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/29270-logitech-m185-grey-910-002225",
+    "price": 10650,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-387480": {
+    "categoria": "mouse",
+    "nombre": "Klip Xtreme Ecolast (KMW-775)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/387480-klip-xtreme-ecolast-kmw-775",
+    "price": 10648,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-28893": {
+    "categoria": "mouse",
+    "nombre": "Genius NX-7000 (Negro) (31030109100)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/28893-genius-nx-7000-negro-31030109100",
+    "price": 7500,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-240908": {
+    "categoria": "mouse",
+    "nombre": "Klip Xtreme SlimSurfer - Black (KMW-415BK)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/240908-klip-xtreme-slimsurfer-black-kmw-415bk",
+    "price": 6860,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-58140": {
+    "categoria": "mouse",
+    "nombre": "Redragon M908 Impact RGB MMO Gaming Mouse",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/58140-redragon-m908-impact-rgb-mmo-gaming-mouse",
+    "price": 32990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-363971": {
+    "categoria": "mouse",
+    "nombre": "Logitech MX Master 4 - Graphite (910-007563 / 910-007565)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/363971-logitech-mx-master-4-graphite-910-007563-910-007565",
+    "price": 99990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-181927": {
+    "categoria": "mouse",
+    "nombre": "HP 150 Wired Mouse (240J6AA)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/181927-hp-150-wired-mouse-240j6aa",
+    "price": 6990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-377911": {
+    "categoria": "mouse",
+    "nombre": "HP Mouse 400 Quiet Wireless - Maple (AZ7B6AA)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/377911-hp-mouse-400-quiet-wireless-maple-az7b6aa",
+    "price": 16990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-40416": {
+    "categoria": "mouse",
+    "nombre": "Kensington Pro Fit Wireless Mouse (27099 - K72452WW)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/40416-kensington-pro-fit-wireless-mouse-27099-k72452ww",
+    "price": 11396,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-396831": {
+    "categoria": "mouse",
+    "nombre": "Akko Cat Theme Mouse - Fortuna",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/396831-akko-cat-theme-mouse-fortuna",
+    "price": 26093,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-254481": {
+    "categoria": "mouse",
+    "nombre": "Redragon M916 King Pro 4K - Black",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/254481-redragon-m916-king-pro-4k-black",
+    "price": 54720,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-220422": {
+    "categoria": "mouse",
+    "nombre": "Kensington Slimblade 2.0 - Blanco (27548)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/220422-kensington-slimblade-20-blanco-27548",
+    "price": 13377,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-378345": {
+    "categoria": "mouse",
+    "nombre": "HP Mouse 400 Quiet Wireless - Pink (AZ7B5AA)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/378345-hp-mouse-400-quiet-wireless-pink-az7b5aa",
+    "price": 16990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-408283": {
+    "categoria": "mouse",
+    "nombre": "Microlab M40C - Blue (9729)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/408283-microlab-m40c-blue-9729",
+    "price": 3990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-93454": {
+    "categoria": "mouse",
+    "nombre": "Redragon M601-RGB Centrophorus 2 Pro",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/93454-redragon-m601-rgb-centrophorus-2-pro",
+    "price": 8690,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-377910": {
+    "categoria": "mouse",
+    "nombre": "HP Mouse 400 Quiet Wireless - Negro (AZ7B2AA)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/377910-hp-mouse-400-quiet-wireless-negro-az7b2aa",
+    "price": 18990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-244234": {
+    "categoria": "mouse",
+    "nombre": "HP Gaming M10 (Negro) (7YA10PA)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/244234-hp-gaming-m10-negro-7ya10pa",
+    "price": 4990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-391496": {
+    "categoria": "mouse",
+    "nombre": "Maxell Wireless Vertical Mouse - Black (MOWLBT-750)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/391496-maxell-wireless-vertical-mouse-black-mowlbt-750",
+    "price": 20990,
+    "inStock": true,
+    "sourceId": "solotodo-mouse",
+    "checkedAt": "2026-12-16T23:57:36.248Z"
+  },
+  "solotodo-45984": {
+    "categoria": "teclado",
+    "nombre": "Razer Ornata Chroma (Español) (RZ03-02041000-R311)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/45984-razer-ornata-chroma-espanol-rz03-02041000-r311",
+    "price": 47490,
+    "inStock": true,
+    "sourceId": "solotodo-teclado",
+    "checkedAt": "2026-12-16T23:57:25.866Z"
+  },
+  "solotodo-268174": {
+    "categoria": "procesador",
+    "nombre": "Ninja 3EN1 1200W CB350EU",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/268174-ninja-3en1-1200w-cb350eu",
+    "price": 134991,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-270306": {
+    "categoria": "procesador",
+    "nombre": "Philips HR7301/90",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/270306-philips-hr730190",
+    "price": 53990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-369642": {
+    "categoria": "procesador",
+    "nombre": "Hex Gaming Shadow Tower Twin ST-501",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/369642-hex-gaming-shadow-tower-twin-st-501",
+    "price": 31990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-3503": {
+    "categoria": "procesador",
+    "nombre": "Intel Core i5-2310",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/3503-intel-core-i5-2310",
+    "price": 19990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-360211": {
+    "categoria": "procesador",
+    "nombre": "Alseye W90 (AMD)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/360211-alseye-w90-amd",
+    "price": 33900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-265057": {
+    "categoria": "procesador",
+    "nombre": "Intel Core i9-14900KF [CM8071505094018]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/265057-intel-core-i9-14900kf-cm8071505094018",
+    "price": 594990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-395784": {
+    "categoria": "procesador",
+    "nombre": "EINAREX Ventus V100 ARGB - Black",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/395784-einarex-ventus-v100-argb-black",
+    "price": 29900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-117431": {
+    "categoria": "procesador",
+    "nombre": "AMD Ryzen 5 5600G [100-100000252BOX]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/117431-amd-ryzen-5-5600g-100-100000252box",
+    "price": 227890,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-140384": {
+    "categoria": "procesador",
+    "nombre": "AMD Ryzen 5 4500 [100-100000644BOX]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/140384-amd-ryzen-5-4500-100-100000644box",
+    "price": 94240,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-1538": {
+    "categoria": "procesador",
+    "nombre": "Intel Core i5-2300",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/1538-intel-core-i5-2300",
+    "price": 22990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-152133": {
+    "categoria": "procesador",
+    "nombre": "Intel Core i7-13700KF [BX8071513700KF]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/152133-intel-core-i7-13700kf-bx8071513700kf",
+    "price": 475900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-152128": {
+    "categoria": "procesador",
+    "nombre": "Intel Core i9-13900K [BX8071513900K]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/152128-intel-core-i9-13900k-bx8071513900k",
+    "price": 629900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-214631": {
+    "categoria": "procesador",
+    "nombre": "Thermalright Assassin X 120 Refined SE PLUS",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/214631-thermalright-assassin-x-120-refined-se-plus",
+    "price": 22990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-274289": {
+    "categoria": "procesador",
+    "nombre": "Gigabyte GAMING 360 ICE",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/274289-gigabyte-gaming-360-ice",
+    "price": 86440,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-396725": {
+    "categoria": "procesador",
+    "nombre": "Corsair iCUE LINK TITAN 360 RX LCD - Black [CW-9061023-WW]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/396725-corsair-icue-link-titan-360-rx-lcd-black-cw-9061023-ww",
+    "price": 242990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-233326": {
+    "categoria": "procesador",
+    "nombre": "Intel Core i7-14700 [BX8071514700]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/233326-intel-core-i7-14700-bx8071514700",
+    "price": 418900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.028Z"
+  },
+  "solotodo-428108": {
+    "categoria": "procesador",
+    "nombre": "Ocypus Iota L36 BK [IOTA-L36-BK3ANWNN00X-GL]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/428108-ocypus-iota-l36-bk-iota-l36-bk3anwnn00x-gl",
+    "price": 89900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.029Z"
+  },
+  "solotodo-417550": {
+    "categoria": "procesador",
+    "nombre": "Sudokoo SK700V MACH [R-SK700VM-BKNDAN-GAS]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/417550-sudokoo-sk700v-mach-r-sk700vm-bkndan-gas",
+    "price": 89990,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.029Z"
+  },
+  "solotodo-429066": {
+    "categoria": "procesador",
+    "nombre": "Newgen Breeze 120 ARGB Black [NWG-AC-BZ120-ARGB-BK]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/429066-newgen-breeze-120-argb-black-nwg-ac-bz120-argb-bk",
+    "price": 19900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.029Z"
+  },
+  "solotodo-428024": {
+    "categoria": "procesador",
+    "nombre": "Tryx Turris T620 - Black [H-T620N-DM2M-G0W]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/428024-tryx-turris-t620-black-h-t620n-dm2m-g0w",
+    "price": 135900,
+    "inStock": true,
+    "sourceId": "solotodo-procesador",
+    "checkedAt": "2026-12-16T23:57:48.029Z"
+  },
+  "solotodo-355722": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual Radeon RX 9060 XT 16GB [DUAL-RX9060XT-16G / 90YV0LG2-MVAA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/355722-asus-dual-radeon-rx-9060-xt-16gb-dual-rx9060xt-16g-90yv0lg2-mvaa00",
+    "price": 704520,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-276343": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Prime Radeon RX 9070 XT OC Edition 16GB [PRIME-RX9070XT-O16G / 90YV0L71-M0AA00 / 90YV0L71-MVAA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/276343-asus-prime-radeon-rx-9070-xt-oc-edition-16gb-prime-rx9070xt-o16g-90yv0l71-m0aa00-90yv0l71-mvaa00",
+    "price": 1014144,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-422516": {
+    "categoria": "tarjeta-video",
+    "nombre": "Golden Memory RX 7600S 8GB",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/422516-golden-memory-rx-7600s-8gb",
+    "price": 349000,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-406331": {
+    "categoria": "tarjeta-video",
+    "nombre": "Gigabyte Radeon RX 9070 GRE GAMING OC 12G [GV-R907GREGAMING OC-12GD]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/406331-gigabyte-radeon-rx-9070-gre-gaming-oc-12g-gv-r907gregaming-oc-12gd",
+    "price": 759990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-270835": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual Radeon RX 7600 EVO OC Edition 8GB GDDR6 [DUAL-RX7600-O8G-EVO]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/270835-asus-dual-radeon-rx-7600-evo-oc-edition-8gb-gddr6-dual-rx7600-o8g-evo",
+    "price": 449900,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-273173": {
+    "categoria": "tarjeta-video",
+    "nombre": "MSI GeForce RTX 5060 Ti 8G VENTUS 2X OC PLUS [G506T-8V2CP]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/273173-msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus-g506t-8v2cp",
+    "price": 624416,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-278229": {
+    "categoria": "tarjeta-video",
+    "nombre": "Sapphire Pulse AMD Radeon RX 9060 XT 16GB [11350-03-20G]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/278229-sapphire-pulse-amd-radeon-rx-9060-xt-16gb-11350-03-20g",
+    "price": 751165,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-277967": {
+    "categoria": "tarjeta-video",
+    "nombre": "Gigabyte GeForce RTX 5060 WINDFORCE OC 8G [GV-N5060WF2OC-8GD]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/277967-gigabyte-geforce-rtx-5060-windforce-oc-8g-gv-n5060wf2oc-8gd",
+    "price": 588905,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-400054": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Edition Advanced [DUAL-RTX5060-O8G-A / 90YV0PS0-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/400054-asus-dual-geforce-rtx-5060-8gb-gddr7-oc-edition-advanced-dual-rtx5060-o8g-a-90yv0ps0-m0aa00",
+    "price": 599990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-266750": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition [PRIME-RTX5070TI-O16G]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/266750-asus-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-prime-rtx5070ti-o16g",
+    "price": 1499990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-270043": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS TUF Gaming Radeon RX 9070 XT 16GB GDDR6 OC Edition [TUF-RX9070XT-O16G-GAMING / 90YV0L76-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/270043-asus-tuf-gaming-radeon-rx-9070-xt-16gb-gddr6-oc-edition-tuf-rx9070xt-o16g-gaming-90yv0l76-m0aa00",
+    "price": 1109900,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-270071": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASRock Radeon RX 9070 Challenger 16GB [RX9070 CL 16G]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/270071-asrock-radeon-rx-9070-challenger-16gb-rx9070-cl-16g",
+    "price": 899900,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-272349": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASRock Arc B570 Challenger 10GB OC [B570 CL 10GO]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/272349-asrock-arc-b570-challenger-10gb-oc-b570-cl-10go",
+    "price": 379000,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-387590": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual GeForce RTX 5060 EVO OC Edition 8GB GDDR7 [DUAL-RTX5060-O8G-EVO / 90YV0NS0-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/387590-asus-dual-geforce-rtx-5060-evo-oc-edition-8gb-gddr7-dual-rtx5060-o8g-evo-90yv0ns0-m0aa00",
+    "price": 593990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.036Z"
+  },
+  "solotodo-421738": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual Radeon RX 9050 8GB GDDR6 OC Edition [DUAL-RX9050-O8G / 90YV0PL0-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/421738-asus-dual-radeon-rx-9050-8gb-gddr6-oc-edition-dual-rx9050-o8g-90yv0pl0-m0aa00",
+    "price": 399500,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.037Z"
+  },
+  "solotodo-292325": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Prime GeForce RTX 5050 8GB GDDR6 OC Edition [PRIME-RTX5050-O8G / 90YV0N70-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/292325-asus-prime-geforce-rtx-5050-8gb-gddr6-oc-edition-prime-rtx5050-o8g-90yv0n70-m0aa00",
+    "price": 546535,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.037Z"
+  },
+  "solotodo-277372": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Prime Radeon RX 9060 XT 16GB GDDR6 OC Edition [PRIME-RX9060XT-O16G]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/277372-asus-prime-radeon-rx-9060-xt-16gb-gddr6-oc-edition-prime-rx9060xt-o16g",
+    "price": 856520,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.037Z"
+  },
+  "solotodo-384623": {
+    "categoria": "tarjeta-video",
+    "nombre": "ASUS Dual GeForce RTX 5060 Ti EVO OC Edition [DUAL-RTX5060TI-O16G-EVO / 90YV0NQ0-M0AA00]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/384623-asus-dual-geforce-rtx-5060-ti-evo-oc-edition-dual-rtx5060ti-o16g-evo-90yv0nq0-m0aa00",
+    "price": 964990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.037Z"
+  },
+  "solotodo-235256": {
+    "categoria": "tarjeta-video",
+    "nombre": "MSI GeForce RTX 3050 VENTUS 2X 6G OC [912-V812-201]",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/235256-msi-geforce-rtx-3050-ventus-2x-6g-oc-912-v812-201",
+    "price": 330990,
+    "inStock": true,
+    "sourceId": "solotodo-tarjeta-video",
+    "checkedAt": "2026-12-16T23:57:54.037Z"
+  },
+  "solotodo-253373": {
+    "categoria": "ssd",
+    "nombre": "Kingston NV3 1 TB (SNV3S/1000G)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/253373-kingston-nv3-1-tb-snv3s1000g",
+    "price": 146300,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-355828": {
+    "categoria": "ssd",
+    "nombre": "Western Digital Green 1 TB (WDS100T5G0A)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/355828-western-digital-green-1-tb-wds100t5g0a",
+    "price": 129990,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-253375": {
+    "categoria": "ssd",
+    "nombre": "Kingston NV3 500 GB (SNV3S/500G)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/253375-kingston-nv3-500-gb-snv3s500g",
+    "price": 102700,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-253374": {
+    "categoria": "ssd",
+    "nombre": "Kingston NV3 2 TB (SNV3S/2000G)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/253374-kingston-nv3-2-tb-snv3s2000g",
+    "price": 309990,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-404247": {
+    "categoria": "ssd",
+    "nombre": "SanDisk PC SN5000S 512 GB (SDEPNSJ-512G)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/404247-sandisk-pc-sn5000s-512-gb-sdepnsj-512g",
+    "price": 75000,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-43025": {
+    "categoria": "ssd",
+    "nombre": "Kingston SSDNow A400 960 GB (SA400S37/960G)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/43025-kingston-ssdnow-a400-960-gb-sa400s37960g",
+    "price": 149000,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-213871": {
+    "categoria": "ssd",
+    "nombre": "MSI Spatium S270 480 GB (S78-440E350-P83)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/213871-msi-spatium-s270-480-gb-s78-440e350-p83",
+    "price": 69900,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-273865": {
+    "categoria": "ssd",
+    "nombre": "Kingston FURY Renegade G5 1 TB (SFYR2S/1T0)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/273865-kingston-fury-renegade-g5-1-tb-sfyr2s1t0",
+    "price": 254900,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-273866": {
+    "categoria": "ssd",
+    "nombre": "Kingston FURY Renegade G5 2 TB (SFYR2S/2T0)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/273866-kingston-fury-renegade-g5-2-tb-sfyr2s2t0",
+    "price": 488832,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-123422": {
+    "categoria": "ssd",
+    "nombre": "Team CX2 256 GB (T253X6256G0C101)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/123422-team-cx2-256-gb-t253x6256g0c101",
+    "price": 40900,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-52220": {
+    "categoria": "ssd",
+    "nombre": "A-DATA Ultimate SU650 240 GB (ASU650SS-240GT-R)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/52220-a-data-ultimate-su650-240-gb-asu650ss-240gt-r",
+    "price": 39768,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-213790": {
+    "categoria": "ssd",
+    "nombre": "A-DATA Legend 710 512 GB (ALEG-710-512GCS)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/213790-a-data-legend-710-512-gb-aleg-710-512gcs",
+    "price": 89585,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-280769": {
+    "categoria": "ssd",
+    "nombre": "Western Digital Black SN7100 2 TB (WDS200T4X0E)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/280769-western-digital-black-sn7100-2-tb-wds200t4x0e",
+    "price": 359900,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-266706": {
+    "categoria": "ssd",
+    "nombre": "A-DATA Legend 860 500 GB (SLEG-860-500GCS)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/266706-a-data-legend-860-500-gb-sleg-860-500gcs",
+    "price": 95490,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.668Z"
+  },
+  "solotodo-258062": {
+    "categoria": "ssd",
+    "nombre": "Airflow Perfect 1 TB (1 TB Gen3x4 2280)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/258062-airflow-perfect-1-tb-1-tb-gen3x4-2280",
+    "price": 134900,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-127680": {
+    "categoria": "ssd",
+    "nombre": "A-DATA XPG Gammix S70 BLADE 1 TB (AGAMMIXS70B-1T-CS)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/127680-a-data-xpg-gammix-s70-blade-1-tb-agammixs70b-1t-cs",
+    "price": 239000,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-230657": {
+    "categoria": "ssd",
+    "nombre": "A-DATA Ultimate SU650 1 TB (ASU650SS-1TT-R)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/230657-a-data-ultimate-su650-1-tb-asu650ss-1tt-r",
+    "price": 140600,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-256908": {
+    "categoria": "ssd",
+    "nombre": "Crucial P310 1 TB (CT1000P310SSD8)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/256908-crucial-p310-1-tb-ct1000p310ssd8",
+    "price": 174990,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-55142": {
+    "categoria": "ssd",
+    "nombre": "A-DATA Ultimate SU650 960 GB (ASU650SS-960GT-R)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/55142-a-data-ultimate-su650-960-gb-asu650ss-960gt-r",
+    "price": 134900,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  },
+  "solotodo-213791": {
+    "categoria": "ssd",
+    "nombre": "A-DATA Legend 710 1 TB (ALEG-710-1TCS)",
+    "tienda": "SoloTodo.cl",
+    "url": "https://www.solotodo.cl/products/213791-a-data-legend-710-1-tb-aleg-710-1tcs",
+    "price": 143970,
+    "inStock": true,
+    "sourceId": "solotodo-ssd",
+    "checkedAt": "2026-12-16T23:57:59.669Z"
+  }
+}
